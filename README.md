@@ -1,13 +1,13 @@
-# Lazer cut jewelry box
+# Laser cut jewelry box
 
 ## Creator
 Gabriel Ovadia
 
 ## Description
-Hello, this is a jewerly box that can be made using a Lazer cutter. Please try it out also if you are up to it then feel free to make some improvments.
+Hello, this is a jewerly box that can be made using a Laser cutter. Please try it out also if you are up to it then feel free to make some improvments.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+## Acknowledgment
+Make using FreeCAD and Laser Cut Interlocking workbench.
 
 ## License
 CC BY-NC 4.0  
